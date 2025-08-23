@@ -80,9 +80,9 @@ WSGI_APPLICATION = 'core.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',
+        'ENGINE': 'django.db.backends.postgresql',
         'HOST': config('DB_HOST', default='localhost'),
-        'PORT': config('DB_PORT', default='3306', cast=int),
+        'PORT': config('DB_PORT', default='5432', cast=int),
         'NAME': config('DB_NAME', default='mydatabase'),
         'USER': config('DB_USER', default='myuser'),
         'PASSWORD': config('DB_PASSWORD', default='mypassword'),
